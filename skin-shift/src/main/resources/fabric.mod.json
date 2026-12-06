@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "skinshift",
+  "version": "${version}",
+  "name": "Skin Shift",
+  "description": "Y tusuna basili tutarak istedigin canliya donus. Canlinin cani ve ozellikleri sana gecer. Free cam dahil.",
+  "authors": ["ato"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.skinshift.SkinShift"],
+    "client": ["com.skinshift.client.SkinShiftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
